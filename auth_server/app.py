@@ -50,6 +50,7 @@ def register_client():
         "scopes": ["read:users", "write:users"]
     }
     
+    
     Response:
     {
         "client_id": "client_abc123...",

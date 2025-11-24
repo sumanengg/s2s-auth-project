@@ -6,6 +6,7 @@ __pycache__/
 .Python
 env/
 venv/
+s2s_venv/
 ENV/
 build/
 develop-eggs/
